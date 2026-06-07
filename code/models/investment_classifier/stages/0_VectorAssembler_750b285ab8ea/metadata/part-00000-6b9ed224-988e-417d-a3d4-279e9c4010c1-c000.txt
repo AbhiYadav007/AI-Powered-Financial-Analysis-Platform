@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1780828861327,"sparkVersion":"4.1.1","uid":"VectorAssembler_750b285ab8ea","paramMap":{"inputCols":["MA_7","MA_30","MA_90","RSI","Volatility","Daily_Return","Sharpe_Ratio"],"outputCol":"features"},"defaultParamMap":{"handleInvalid":"error","outputCol":"VectorAssembler_750b285ab8ea__output"}}
